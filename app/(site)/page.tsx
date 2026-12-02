@@ -4,6 +4,7 @@ import Link from 'next/link'
 import type { ReactNode } from 'react'
 
 import { SOCIAL_ICONS } from '@/components/ui/social-icons'
+import type { Metadata } from 'next'
 
 import { BlogSpotlight } from '@/components/home/blog-spotlight'
 import { HeroWord } from '@/components/hero/hero-word'
@@ -26,6 +27,10 @@ import {
 
 /** The hero keeps exactly three social badges. */
 const HERO_SOCIAL_KEYS = ['github', 'linkedin', 'instagram']
+
+export const metadata: Metadata = {
+  alternates: { canonical: '/' },
+}
 
 export default async function HomePage() {
   const home = getHomeContent()

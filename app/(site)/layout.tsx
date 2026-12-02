@@ -42,15 +42,27 @@ export const metadata: Metadata = {
     description: site.defaultSeo.description,
     url: 'https://ahmad-sajid.vercel.app',
     locale: 'en_US',
+    images: [
+      {
+        url: 'https://iiwoduahtoqiyplgogfl.supabase.co/storage/v1/object/public/media/og-default.png',
+        width: 1200,
+        height: 630,
+        alt: 'Ahmad Sajid — Software Engineer',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: site.defaultSeo.title,
     description: site.defaultSeo.description,
+    images: ['https://iiwoduahtoqiyplgogfl.supabase.co/storage/v1/object/public/media/og-default.png'],
   },
   robots: {
     index: true,
     follow: true,
+  },
+  verification: {
+    google: '_dBMq_7B2xcs1z4Zp-k0WjdaxMIU2gCUHoGiD7H4NOY',
   },
 }
 

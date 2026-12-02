@@ -9,6 +9,7 @@ import { getContactContent, getSiteContent } from '@/lib/content'
 import { getSocialLinks } from '@/lib/data'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/contact' },
   title: 'Contact',
   description:
     'Contact Ahmad Sajid — hiring, freelance projects, or questions about the work. Replies are personal, not automated.',
@@ -40,7 +41,7 @@ export default async function ContactPage() {
   const socials = await getSocialLinks()
 
   return (
-    <div className="page-gutter py-10">
+    <div className="page-gutter py-14">
       <PageHeader title={contact.heading} intro={contact.intro} />
 
       <ScrollSlide from="up">
@@ -50,7 +51,7 @@ export default async function ContactPage() {
         </p>
       </ScrollSlide>
 
-      <div className="mt-10 grid items-stretch gap-8 lg:grid-cols-[7fr_3fr]">
+      <div className="mt-10 grid items-stretch gap-8 lg:grid-cols-[6fr_5fr]">
         <ScrollSlide from="left" className="h-full">
           <div className="h-full rounded-3xl border border-border bg-surface p-6 shadow-[0_30px_60px_rgba(0,0,0,0.25)] sm:p-8">
             <ContactForm

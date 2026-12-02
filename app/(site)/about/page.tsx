@@ -10,6 +10,7 @@ import { getAboutContent, getHomeContent, getSiteContent } from '@/lib/content'
 import { EDUCATION_LOGOS, IMAGES } from '@/lib/images'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/about' },
   title: 'About',
   description:
     'About Ahmad Sajid — software engineer in Lahore: his story, where he has worked, education and certificates.',

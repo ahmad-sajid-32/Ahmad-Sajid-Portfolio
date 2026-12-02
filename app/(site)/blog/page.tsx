@@ -7,6 +7,7 @@ import { PageHeader } from '@/components/ui/page-header'
 import { getPublishedPosts } from '@/lib/data'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog' },
   title: 'Blog',
   description:
     'Notes on backend engineering, AI agents and automation from Ahmad Sajid — production lessons, RAG, and the occasional expensive mistake, documented.',
