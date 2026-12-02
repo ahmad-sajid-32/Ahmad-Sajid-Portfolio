@@ -7,6 +7,7 @@ import { PageHeader } from '@/components/ui/page-header'
 import { getPublishedProjects, TRACK_LABELS } from '@/lib/data'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/projects' },
   title: 'Projects',
   description:
     'Case studies of Ahmad Sajid\u2019s work — an AI agent platform in production, booking and back-office systems, a RAG-powered library, and more.',

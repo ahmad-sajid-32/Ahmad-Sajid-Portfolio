@@ -30,6 +30,7 @@ export async function generateMetadata({
   return {
     title,
     description,
+    alternates: { canonical: `/blog/${post.slug}` },
     openGraph: {
       type: 'article',
       title,
@@ -65,8 +66,27 @@ export default async function PostDetailPage({ params }: PostPageProps) {
     .filter(Boolean)
     .join(' · ')
 
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: post.title,
+    description: post.excerpt,
+    datePublished: post.publishedAt ?? undefined,
+    author: {
+      '@type': 'Person',
+      name: 'Ahmad Sajid',
+      url: 'https://ahmad-sajid.vercel.app',
+    },
+    image: cover?.url ?? undefined,
+    mainEntityOfPage: `https://ahmad-sajid.vercel.app/blog/${post.slug}`,
+  }
+
   return (
     <article className="page-gutter py-14">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <ScrollSlide from="left">
         <header className="relative max-w-3xl">
         <div
