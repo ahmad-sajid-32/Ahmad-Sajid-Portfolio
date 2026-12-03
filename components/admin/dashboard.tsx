@@ -151,6 +151,30 @@ export async function AdminDashboard({ payload }: Props) {
               </a>
             </div>
           </div>
+
+          <div className="pfdb-card">
+            <h3 className="pfdb-card-title">Visibility</h3>
+            <p className="pfdb-vis-text">
+              Search Console verified · sitemap submitted · 21 pages discovered. Impressions and
+              clicks live in Search Console — one click, with your Google sign-in.
+            </p>
+            <div className="pfdb-vis-links">
+              <a
+                href="https://search.google.com/search-console/performance/search-analytics?resource_id=https%3A%2F%2Fahmad-sajid.vercel.app%2F"
+                rel="noreferrer"
+                target="_blank"
+              >
+                Search performance ↗
+              </a>
+              <a
+                href="https://search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Fahmad-sajid.vercel.app%2F"
+                rel="noreferrer"
+                target="_blank"
+              >
+                Sitemap status ↗
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </div>
