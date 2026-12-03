@@ -318,3 +318,26 @@ h2 {
   font-size: 15px;
   margin-bottom: 2px;
 }
+.pfdb-vis-text {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--theme-elevation-600);
+  margin: 0 0 10px;
+}
+.pfdb-vis-links {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.pfdb-vis-links a {
+  font-size: 13px;
+  font-weight: 600;
+  color: #e8a33d;
+  border: 1px solid var(--theme-border-color);
+  border-radius: 9px;
+  padding: 7px 12px;
+  text-decoration: none;
+}
+.pfdb-vis-links a:hover {
+  border-color: #e8a33d;
+}
