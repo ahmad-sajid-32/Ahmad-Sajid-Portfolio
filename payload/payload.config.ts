@@ -41,6 +41,12 @@ export default buildConfig({
     },
     meta: {
       titleSuffix: ' — Ahmad Sajid Portfolio',
+      // The site's own AS-badge favicon (app/icon.svg artwork, served
+      // statically from public/) instead of the default Payload icon.
+      icons: {
+        icon: '/favicon.svg',
+        shortcut: '/favicon.svg',
+      },
     },
     components: {
       graphics: {
