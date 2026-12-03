@@ -39,6 +39,16 @@ export default buildConfig({
     importMap: {
       baseDir: path.resolve(dirname, '..'),
     },
+    meta: {
+      titleSuffix: ' — Ahmad Sajid Portfolio',
+    },
+    components: {
+      graphics: {
+        Logo: { exportName: 'AdminLogo', path: '/components/admin/logo' },
+        Icon: { exportName: 'AdminIcon', path: '/components/admin/icon' },
+      },
+      beforeDashboard: [{ exportName: 'AdminDashboard', path: '/components/admin/dashboard' }],
+    },
   },
   collections: [Users, Media, Projects, Technologies, Posts, PostCategories, ContactSubmissions],
   globals: [Socials],

@@ -1,0 +1,317 @@
+/* Portfolio admin branding — loaded after @payloadcms/next/css in
+   app/(payload)/layout.tsx. Payload's theme derives every surface
+   from the --color-base-* ramp (light theme reads it directly, dark
+   theme inverts it), so re-tinting that one ramp re-skins the whole
+   panel in the Lahore Dusk palette. The --color-success-* ramp is
+   Payload's accent (links, focus, active states) and is remapped to
+   the brand amber. Component styles for the custom Logo / Icon /
+   Dashboard live at the bottom (.pf-logo, .pf-icon, .pfdb-*). */
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* Plum-tinted neutral ramp (monotone light → dark). */
+  --color-base-0: #fdf8ef;
+  --color-base-50: #f8efdf;
+  --color-base-100: #f2e6d0;
+  --color-base-150: #ead9c0;
+  --color-base-200: #dfc5a5;
+  --color-base-250: #d0ad88;
+  --color-base-300: #bd926e;
+  --color-base-350: #a87a5e;
+  --color-base-400: #916452;
+  --color-base-450: #7c4f4a;
+  --color-base-500: #683e44;
+  --color-base-550: #57333d;
+  --color-base-600: #472a35;
+  --color-base-650: #3a232e;
+  --color-base-700: #2f1d29;
+  --color-base-750: #261826;
+  --color-base-800: #211422;
+  --color-base-850: #1c111e;
+  --color-base-900: #140d16;
+  --color-base-950: #0e0811;
+  --color-base-1000: #07040a;
+
+  /* Amber accent ramp (Payload "success" = links / focus / active). */
+  --color-success-50: #fdf6e3;
+  --color-success-100: #fbeec3;
+  --color-success-150: #f7df9e;
+  --color-success-200: #f2cd74;
+  --color-success-250: #eebd52;
+  --color-success-300: #eab543;
+  --color-success-350: #e8a33d;
+  --color-success-400: #dd942c;
+  --color-success-450: #cc8220;
+  --color-success-500: #b87116;
+  --color-success-550: #a36212;
+  --color-success-600: #8f550f;
+  --color-success-650: #7a480d;
+  --color-success-700: #66400c;
+  --color-success-750: #52350c;
+  --color-success-800: #42300f;
+  --color-success-850: #33270f;
+  --color-success-900: #261d0d;
+  --color-success-950: #1a1409;
+
+  --font-body: 'Manrope', 'Helvetica Neue', helvetica, arial, sans-serif;
+}
+
+/* Display type for admin headings. */
+h1,
+h2 {
+  font-family: 'Fraunces', Georgia, serif;
+  letter-spacing: -0.01em;
+}
+
+/* Primary actions in brand amber. */
+.btn--style-primary {
+  --bg-color: #e8a33d;
+  --color: #2b171e;
+  --hover-bg: #d18f2a;
+  --hover-color: #2b171e;
+}
+
+/* ---------- Logo (login screen) ---------- */
+.pf-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.pf-logo-badge {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #e8a33d;
+  color: #2b171e;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 600;
+  font-size: 19px;
+}
+.pf-logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+.pf-logo-name {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 600;
+  font-size: 22px;
+}
+.pf-logo-stop {
+  color: #e8a33d;
+}
+.pf-logo-sub {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  opacity: 0.65;
+}
+
+/* ---------- Icon (admin nav) ---------- */
+.pf-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: #e8a33d;
+  color: #2b171e;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* ---------- Custom dashboard block ---------- */
+.pfdb {
+  margin-bottom: 24px;
+  font-family: var(--font-body);
+}
+.pfdb-welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  background: var(--theme-elevation-100);
+  border: 1px solid var(--theme-border-color);
+  border-radius: 14px;
+  padding: 20px 22px;
+  margin-bottom: 14px;
+}
+.pfdb-welcome-title {
+  font-size: 24px;
+  font-weight: 500;
+  margin: 0;
+}
+.pfdb-welcome-title em {
+  color: #e8a33d;
+}
+.pfdb-welcome-sub {
+  margin: 6px 0 0;
+  font-size: 13.5px;
+  color: var(--theme-elevation-600);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.pfdb-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #4ade80;
+  flex: none;
+}
+.pfdb-welcome-actions {
+  display: flex;
+  gap: 10px;
+}
+.pfdb-btn {
+  padding: 9px 15px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  border: 1px solid var(--theme-border-color);
+  color: inherit;
+  text-decoration: none;
+  background: var(--theme-elevation-50);
+}
+.pfdb-btn-amber {
+  background: #e8a33d;
+  border-color: #e8a33d;
+  color: #2b171e;
+  font-weight: 700;
+}
+.pfdb-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 14px;
+}
+@media (max-width: 900px) {
+  .pfdb-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.pfdb-stat {
+  background: var(--theme-elevation-100);
+  border: 1px solid var(--theme-border-color);
+  border-radius: 14px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+}
+.pfdb-stat:hover {
+  border-color: #e8a33d;
+}
+.pfdb-stat-num {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 32px;
+  line-height: 1;
+  color: #e8a33d;
+}
+.pfdb-stat-label {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--theme-elevation-600);
+  margin-top: 5px;
+}
+.pfdb-stat-go {
+  font-size: 12.5px;
+  margin-top: 9px;
+  opacity: 0.75;
+}
+.pfdb-cols {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 14px;
+}
+@media (max-width: 900px) {
+  .pfdb-cols {
+    grid-template-columns: 1fr;
+  }
+}
+.pfdb-side {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.pfdb-card {
+  background: var(--theme-elevation-100);
+  border: 1px solid var(--theme-border-color);
+  border-radius: 14px;
+  padding: 16px 18px;
+}
+.pfdb-card-title {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--theme-elevation-600);
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+.pfdb-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 2px;
+  border-top: 1px solid var(--theme-border-color);
+  font-size: 14px;
+  color: inherit;
+  text-decoration: none;
+}
+.pfdb-row:first-of-type {
+  border-top: none;
+}
+.pfdb-row:hover {
+  color: #e8a33d;
+}
+.pfdb-row-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.pfdb-tag {
+  font-size: 11px;
+  color: #e8a33d;
+  border: 1px solid var(--theme-border-color);
+  padding: 2px 9px;
+  border-radius: 99px;
+  flex: none;
+}
+.pfdb-empty {
+  font-size: 13.5px;
+  color: var(--theme-elevation-600);
+  margin: 4px 0;
+}
+.pfdb-qa {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.pfdb-qa a {
+  border: 1px solid var(--theme-border-color);
+  border-radius: 11px;
+  padding: 11px 13px;
+  font-size: 13.5px;
+  background: var(--theme-elevation-50);
+  color: inherit;
+  text-decoration: none;
+}
+.pfdb-qa a:hover {
+  border-color: #e8a33d;
+}
+.pfdb-qa b {
+  color: #e8a33d;
+  display: block;
+  font-size: 15px;
+  margin-bottom: 2px;
+}

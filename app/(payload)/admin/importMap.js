@@ -22,6 +22,9 @@ import { UploadFeatureClient } from '@payloadcms/richtext-lexical/client'
 import { LexicalDiffComponent } from '@payloadcms/richtext-lexical/rsc'
 import { RscEntryLexicalCell } from '@payloadcms/richtext-lexical/rsc'
 import { RscEntryLexicalField } from '@payloadcms/richtext-lexical/rsc'
+import { AdminDashboard } from '/components/admin/dashboard'
+import { AdminIcon } from '/components/admin/icon'
+import { AdminLogo } from '/components/admin/logo'
 
 export const importMap = {
   '@payloadcms/richtext-lexical/client#AlignFeatureClient': AlignFeatureClient,
@@ -48,4 +51,7 @@ export const importMap = {
   '@payloadcms/richtext-lexical/rsc#LexicalDiffComponent': LexicalDiffComponent,
   '@payloadcms/richtext-lexical/rsc#RscEntryLexicalCell': RscEntryLexicalCell,
   '@payloadcms/richtext-lexical/rsc#RscEntryLexicalField': RscEntryLexicalField,
+  '/components/admin/dashboard#AdminDashboard': AdminDashboard,
+  '/components/admin/icon#AdminIcon': AdminIcon,
+  '/components/admin/logo#AdminLogo': AdminLogo,
 }
